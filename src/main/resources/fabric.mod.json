@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "examreview",
+  "version": "${version}",
+  "name": "Liu37 Mod",
+  "description": "Use /exam and /answer to review GSAT Math A questions.\nUse /playmusic to play music\nUse/weather_search to search the weather\nUse /calc to calculat math question\n......",
+  "authors": [
+    "liu_ouo_tw"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/examreview/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["tw.liuouo.examreview.ExamReviewMod"],
+    "modmenu": [ "tw.liuouo.examreview.ModMenuIntegration" ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
